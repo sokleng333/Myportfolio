@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="hero.css">
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
+</head>
+<style>
+  #typed-text {
+    font-size: 40px; /* or whatever size you use */
+  }
+
+  .typed-cursor {
+    font-size: 40px; /* match the text size */
+     
+  }
+</style>
+<body>
+    <header>
+        
+
+        <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Movie</a></li>
+            <li><a href="#">Tv Show</a></li>
+            <li><a href="#">Library</a></li>
+        </ul>
+        </nav>
+        <div class="profile">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135823.png" alt="">
+        <div class="search-container">
+        <i class="bi bi-search" id="icon"></i>
+        <input type="text" placeholder="Search ">
+        </div>
+    </div>
+       
+
+    </header>
+    <div class="myvideo">
+        <video src="picture/video.mp4"  autoplay muted  loop>
+            
+            
+        </video>
+        <div class="text">
+            <span id="typed-text" style="color: violet;"></span>
+
+        </div>
+    </div>
+      
+   
+    
+</body>
+</html>
+<script>
+    var typed = new Typed('#typed-text  ', {
+        strings: ['Welcome to Herosection'],
+        typeSpeed: 100,
+        loop: true,
+        backSpeed: 100,
+        
+    });
+</script>
+
